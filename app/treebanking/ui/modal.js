@@ -29,9 +29,9 @@ export function showConfirmDialog(message, options = {}) {
 
   const { overlay, msg, ok, cancel, title } = els;
   const {
-    titleText  = "Please confirm",
+    titleText  = "Favor confirmar",
     okText     = "OK",
-    cancelText = "Cancel"
+    cancelText = "Cancelar"
   } = options;
 
   return new Promise((resolve) => {
@@ -97,9 +97,9 @@ export function showPromptDialog(message, options = {}) {
 
   const { overlay, msg, ok, cancel, title } = els;
   const {
-    titleText     = "Save as",
-    okText        = "Save",
-    cancelText    = "Cancel",
+    titleText     = "Salvar como",
+    okText        = "Salvar",
+    cancelText    = "Cancelar",
     defaultValue  = "",
     placeholder   = "treebank.xml"
   } = options;
