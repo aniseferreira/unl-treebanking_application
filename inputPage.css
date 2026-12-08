@@ -5,6 +5,23 @@ html, body{
   display: flex;
   flex-direction: column;
 }
+.app-footer {
+  margin-top: 2.5rem;
+  padding: 1rem 1.5rem;
+  border-top: 1px solid #e0e0e0;
+  text-align: center;
+  font-size: 0.85rem;
+  color: #555555;
+}
+
+.app-footer a {
+  color: #2b579a;
+  text-decoration: none;
+}
+
+.app-footer a:hover {
+  text-decoration: underline;
+}
 
 #header {
   width: 100%;
@@ -108,7 +125,7 @@ html, body{
   padding-right: 1.75rem;
   padding-bottom: 0.9375rem;
   padding-left: 1.75rem;
-  font-size: 0.8125rem;
+  font-size: 0.9rem;
   background-color: #008CBA;
   color: white;
   border-radius: 8px;
@@ -309,7 +326,7 @@ html, body{
 }
 
 .compare-label {
-  font-size: 12px;
+  font-size: 14px;
   font-weight: 600;
   color: #555;
   min-width: 42px;
@@ -346,4 +363,51 @@ html, body{
   font-style: italic;
   margin-left: 4px;
   word-break: break-all;
+}
+
+/* Garante que o painel Advanced Options expanda até o fim sem cortar Tree B e Compare */
+#advancedOptions,
+.advanced-options,
+.advanced-options-content {
+  max-height: 1500px !important;
+  overflow: visible !important;
+}
+
+body,
+.container,
+.main-container {
+  height: auto !important;
+  min-height: 100vh;
+  overflow-y: auto !important;
+}
+
+/* Padroniza o tamanho da fonte e o alinhamento interno dos botões */
+button,
+input[type="button"],
+input[type="submit"],
+.file-upload-label,
+label[for="xmlUpload"],
+label[for="treeAInput"],
+label[for="treeBInput"] {
+  font-size: 1rem !important;      /* ~16px; ajuste para 0.95rem ou 1.05rem se preferir */
+  font-weight: 500;
+  line-height: 1.4;
+  padding: 0.5rem 1rem;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  vertical-align: middle;
+}
+
+/* Caso o navegador exiba o botão nativo do <input type="file"> ("Selecionar arquivo") */
+input[type="file"] {
+  font-size: 0.95rem !important;
+}
+
+input[type="file"]::file-selector-button {
+  font-size: 1rem !important;
+  font-weight: 500;
+  padding: 0.45rem 0.9rem;
+  margin-right: 0.6rem;
+  cursor: pointer;
 }
