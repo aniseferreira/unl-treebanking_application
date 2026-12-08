@@ -895,7 +895,7 @@ export function setupRelationTool() {
     toolBody.innerHTML = `
       <div id="relation-panel">
         <div id="relation-pinned" class="relation-slot">
-          <p style="padding:8px;">Click a word to edit its dependency relation.</p>
+          <p style="padding:8px;">Clique em uma palavra para editar sua relação de dependência.</p>
         </div>
         <div id="relation-hover" class="relation-slot"></div>
       </div>
