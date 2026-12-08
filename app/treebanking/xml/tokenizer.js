@@ -162,6 +162,15 @@ function clientTokenizer(input, params) {
 
   // ── 3. Build the parsed sentences array ─────────────────────────────────
   // Match the shape that parseTreeBankXML would return.
+  const FINAL_PUNCT = [".", "?", "!", ";", "·"]; // Pontuação terminal (inclui ; interrogativo grego e · ano teleia)
+  const GRAPH_PUNCT = ["(", ")", "[", "]", "{", "}", '"', "'", "`", "«", "»", "-", "—"]; // Parênteses, aspas e travessões
+
+  const getPunctRelation = (form, isLastToken) => {
+    if (GRAPH_PUNCT.includes(form)) return "AuxG";
+    if (FINAL_PUNCT.includes(form) || isLastToken) return "AuxK";
+    return "AuxX";
+  };
+
   const parsedSentences = parts
     .map(part => part.trim())
     .filter(Boolean)
@@ -169,13 +178,14 @@ function clientTokenizer(input, params) {
       const tokens = tokenizeSentence(sentText);
       const words = tokens.map((form, tIdx) => {
         const isPunct = PUNCT.includes(form);
+        const isLastToken = tIdx === tokens.length - 1;
         return {
           id:       String(tIdx + 1),
           form,
           word:     form,
           lemma:    "",
           postag:   "",
-          relation: isPunct ? "AuxX" : "",
+          relation: isPunct ? getPunctRelation(form, isLastToken) : "",
           head:     isPunct ? 0 : "",
         };
       });
@@ -218,12 +228,22 @@ async function remoteTokenizer(input, url, params) {
   const newXML = normalizeXML(xmlText);
   const parsedSentences = parseTreeBankXML(newXML);
 
+  const punctuationMarks = [",", ".", "·", ";", ":", "?", "!", "...", "-", "—", "(", ")", "`", "'", '"', "«", "»"];
+  const finalPunct = [".", "?", "!", ";", "·", "..."];
+  const graphPunct = ["(", ")", "[", "]", "{", "}", '"', "'", "`", "«", "»", "-", "—"];
+
   parsedSentences.forEach(sentence => {
-    sentence.words.forEach(word => {
-      const punctuationMarks = [",", ".", "·", ";", ":", "?", "!", "...", "-", "(", ")", "`", "'", '"', "«", "»"];
+    sentence.words.forEach((word, idx) => {
       if (punctuationMarks.includes(word.form)) {
         word.head = 0;
-        word.relation = "AuxX";
+        const isLastToken = idx === sentence.words.length - 1;
+        if (graphPunct.includes(word.form)) {
+          word.relation = "AuxG";
+        } else if (finalPunct.includes(word.form) || isLastToken) {
+          word.relation = "AuxK";
+        } else {
+          word.relation = "AuxX";
+        }
       }
     });
   });
