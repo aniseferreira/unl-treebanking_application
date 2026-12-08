@@ -220,15 +220,15 @@ export function setupMorphTool() {
 
       toolBody.innerHTML = `
         <div class="morph-config">
-          <label for="morph-service-url">Alternative Microservice Address:</label>
+          <label for="morph-service-url">Endereço de microsserviço alternativo:</label>
           <input type="text" id="morph-service-url" placeholder="https://custom-service.org/api">
-          <button id="save-morph-config">Save</button>
-          <button id="clear-morph-config">Reset to Default</button>
+          <button id="save-morph-config">Salvar</button>
+          <button id="clear-morph-config">Restaurar a Default</button>
         </div>
 
         <div id="morph-panel">
           <div id="morph-pinned" class="morph-slot">
-            <p style="padding:8px;">Click a word to view morphological info.</p>
+            <p style="padding:8px;">Clicar em uma palavra para ver morfologia.</p>
           </div>
           <div id="morph-hover" class="morph-slot"></div>
         </div>
@@ -321,7 +321,7 @@ export function setupMorphTool() {
       if (!anotherToolActive) {
         toolBody.innerHTML =
           window.treebankModeHTML ||
-          `<p>Treebanking mode: click a word or node to edit dependencies.</p>`;
+          `<p>Treebanking mode: clique numa palavra ou nó para editar dependências.</p>`;
       }
     }
   };
@@ -359,7 +359,7 @@ function handleAlternateMorphConfig(toolBody) {
 
   document.getElementById('save-morph-config').addEventListener('click', () => {
     const url = inputField.value.trim();
-    if (url && confirm(` Are you sure you want to switch morphology service to ${url}?`)) {
+    if (url && confirm(`Tem certeza que quer mudar para este serviço de morfologia ${url}?`)) {
       localStorage.setItem('customMorphService', url);
       window.customMorphServiceAddress = url;
       //enable preselect to inform user if the service is valid
@@ -562,11 +562,11 @@ export async function renderUserFormsList(word, toolBody) {
       const idx = Number(card.dataset.index);
 
       const confirmDelete = await showConfirmDialog(
-        'Delete this form?',
+        'Apagar esta forma?',
         {
-          titleText: 'Delete form?',
-          okText: 'Delete',
-          cancelText: 'Cancel'
+          titleText: 'Apagar forma?',
+          okText: 'Deletar',
+          cancelText: 'Cancelar'
         }
       );
       if (!confirmDelete) return;

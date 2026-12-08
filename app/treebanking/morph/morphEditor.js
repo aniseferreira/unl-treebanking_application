@@ -37,9 +37,9 @@ export function renderCreateEditorBelow(word, toolBody, opts = {}) {
         <div id="nf-dynamic"></div>
 
         <div class="morph-actions">
-        <button id="nf-reset" class="btn btn-reset" type="button">Reset</button>
-        <button id="nf-cancel" class="btn btn-cancel" type="button">Cancel</button>
-        <button id="nf-save"  class="btn btn-save"  type="button">Save</button>
+        <button id="nf-reset" class="btn btn-reset" type="button">Refazer</button>
+        <button id="nf-cancel" class="btn btn-cancel" type="button">Cancelar</button>
+        <button id="nf-save"  class="btn btn-save"  type="button">Salvar</button>
         </div>
     `;
     toolBody.querySelector('.morph-container')?.appendChild(host);
@@ -375,7 +375,7 @@ host.querySelector('#nf-save').addEventListener('click', async () => {
   if (!lemmaVal) {
     markInvalid(nfLemma);
     await showConfirmDialog(
-      'Lemma cannot be blank.',
+      'Lema não pode ficar em branco.',
       { titleText: 'Missing required field', okText: 'OK', cancelText: 'OK' }
     );
     nfLemma.focus();
@@ -385,7 +385,7 @@ host.querySelector('#nf-save').addEventListener('click', async () => {
   if (!posChar) {
     markInvalid(nfPos);
     await showConfirmDialog(
-      'Part of Speech cannot be blank.',
+      'Part of Speech não pode ficar em branco.',
       { titleText: 'Missing required field', okText: 'OK', cancelText: 'OK' }
     );
     nfPos.focus();
