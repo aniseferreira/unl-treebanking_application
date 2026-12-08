@@ -228,14 +228,14 @@ function handleArtificialTokenClick() {
     <div class="at-panel">
  
       <div class="at-top-buttons">
-        <button class="at-btn active" id="at-create-btn">Create</button>
-        <button class="at-btn" id="at-list-btn">List</button>
+        <button class="at-btn active" id="at-create-btn">Criar</button>
+        <button class="at-btn" id="at-list-btn">Listar</button>
       </div>
  
       <!-- CREATE VIEW -->
       <div id="at-create-view">
         <label class="at-field-label" for="at-visual-rep">
-          Visual representation of new token (optional)
+          Representação visual do novo token (optional)
         </label>
    
         <input class="token-input" type="text">
@@ -245,17 +245,17 @@ function handleArtificialTokenClick() {
           <option value="elliptic">elliptic</option>
         </select>
    
-        <p class="at-insertion-label">Insertion Point</p>
+        <p class="at-insertion-label">Ponto de inserção</p>
         <div class="at-insertion-row">
           <div class="at-insertion-text" id="at-insertion-display">
-            Please select a word
+            Por favor, selecione uma palavra
           </div>
-          <button class="at-icon-btn" id="select-word" title="Select Word">◈</button>
-          <button class="at-icon-btn" id="place-infront" title="Toggle insertion side">→</button>
+          <button class="at-icon-btn" id="select-word" title="Selecionar palavra">◈</button>
+          <button class="at-icon-btn" id="place-infront" title="Alterne o ponto de inserção">→</button>
         </div>
    
         <div class="at-add-btn-wrapper">
-          <button class="at-add-btn" id="at-add-token-btn">Add token</button>
+          <button class="at-add-btn" id="at-add-token-btn">Adicionar o token</button>
         </div>
       </div>
  
@@ -357,7 +357,7 @@ function handleArtificialTokenClick() {
         {
           titleText: "Artificial Token",
           okText: "Okay",
-          cancelText: "Cancel"
+          cancelText: "Cancelar"
         }
       );
 
