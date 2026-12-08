@@ -1,158 +1,158 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="pt-BR">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <link rel="stylesheet" href="questions.css">
-    <title>Questions Content</title>
+    <title>Conteúdo de Ajuda</title>
 </head>
 <body>
-    <h3><u>Getting Started</u></h3>
-    <p>Welcome to Arethusa Lite! This is a lightweight browser-based dependency treebanking editor for ancient and modern languages. 
-    To begin, go to the input page and either paste raw text or upload an existing ALDT XML file. Select your language and text direction, 
-    then click <strong>Edit</strong> to open the editor. Use the <strong>Advanced Options</strong> panel to choose an annotation tagset, 
-    configure a custom tokenization service, or load two files for tree comparison.</p>
+    <h3><u>Primeiros Passos</u></h3>
+    <p>Bem-vindo ao Arethusa Lite! Este é um editor leve de anotação sintática em árvores de dependência (<em>treebanking</em>), baseado no navegador, para línguas antigas e modernas[cite: 1]. 
+    Para começar, vá para a página inicial e cole o texto bruto ou carregue um arquivo XML no formato ALDT existente[cite: 1]. Selecione o idioma e a direção do texto, 
+    e clique em <strong>Editar</strong> para abrir o editor[cite: 1]. Use o painel <strong> Opções avançadas </strong> para escolher um conjunto de etiquetas (<em>tagset</em>), 
+    configurar um serviço personalizado de tokenização ou carregar dois arquivos para comparação de árvores[cite: 1].</p>
     <hr>
 
-    <h3><u>Navigation</u></h3>
-    <p><strong>First/Last buttons:</strong> The double arrows jump to the first or last sentence in your document.</p>
-    <p><strong>Previous/Next buttons:</strong> The single arrows move one sentence backward or forward.</p>
-    <p><strong>Sentence selector:</strong> The dropdown lists all sentences in the file along with a preview of their contents — choose any sentence directly.</p>
+    <h3><u>Navegação</u></h3>
+    <p><strong>Botões First/Last (Início/Fim):</strong> As setas duplas saltam para a primeira ou para a última sentença do seu documento[cite: 1].</p>
+    <p><strong>Botões Previous/Next (Anterior/Próxima):</strong> As setas simples avançam ou retrocedem uma sentença por vez[cite: 1].</p>
+    <p><strong>Seletor de sentenças:</strong> O menu suspenso lista todas as sentenças do arquivo junto com uma prévia do conteúdo — escolha qualquer sentença diretamente[cite: 1].</p>
     <hr>
 
-    <h3><u>Editing the Tree</u></h3>
-    <p><strong>Morphology (Morph tab):</strong> Click the <strong>Morph</strong> tab, then click any word token. The morphology panel will 
-    populate, if the language is supported, attributes are fetched from the Morpheus API. Adjust the POS and attribute dropdowns as needed 
-    and confirm. Click the cog icon for additional options: <em>Preselect</em> assigns every word a morphology from the service's first choice 
-    (sentence navigation will be disabled while preselect is taking place to avoid unwanted behavior).
-    <em>Alternate Morph</em> allows input of alternate morphology microservice URLs.</p>
-    <p><strong>Dependency relations (Relation tab):</strong> Click the <strong>Relation</strong> tab, then click the intended child word. 
-    Select the label and the arc updates immediately. Click the cog icon to enable <em>Advanced Mode</em>, which lets you assign the same 
-    relation to multiple selected words at once. You can also click <em>Highlight Unassigned</em>, this will highlight all words that have 
-    not been assigned a relation tag</p>
-    <p><strong>Artificial tokens (aT tab):</strong> Click the <strong>aT</strong> tab to add a token that is not in the original text. 
-    Enter the word, select its insertion point, and click <strong>Add token</strong>.</p>
-    <p><strong>Undo / Redo:</strong> The undo and redo buttons in the header reverse or replay structural edits in order. Note that undo 
-    and redo only affect structural changes to the tree, not other edits.</p>
+    <h3><u>Editando a Árvore</u></h3>
+    <p><strong>Morfologia (aba Morph):</strong> Clique na aba <strong>Morph</strong> e, em seguida, clique em qualquer palavra (token)[cite: 1]. O painel de morfologia será 
+    preenchido; se o idioma for suportado, os atributos serão obtidos da API Morpheus[cite: 1]. Ajuste os menus suspensos de classe gramatical (POS) e atributos conforme necessário 
+    e confirme[cite: 1]. Clique no ícone de engrenagem para opções adicionais: <em>Preselect</em> atribui a cada palavra a primeira análise morfológica sugerida pelo serviço 
+    (a navegação entre sentenças fica desativada enquanto o <em>Preselect</em> estiver em execução para evitar comportamentos indesejados)[cite: 1].
+    <em>Alternate Morph</em> permite inserir URLs alternativas de microsserviços de morfologia[cite: 1].</p>
+    <p><strong>Relações de dependência (aba Relation):</strong> Clique na aba <strong>Relation</strong> e, em seguida, clique na palavra dependente (filha) desejada[cite: 1]. 
+    Selecione o rótulo e o arco será atualizado imediatamente[cite: 1]. Clique no ícone de engrenagem para ativar o <em>Advanced Mode</em>, que permite atribuir a mesma 
+    relação a várias palavras selecionadas de uma só vez[cite: 1]. Você também pode clicar em <em>Highlight Unassigned</em> para destacar todas as palavras que ainda não 
+    receberam um rótulo de relação[cite: 1].</p>
+    <p><strong>Tokens artificiais (aba aT):</strong> Clique na aba <strong>aT</strong> para adicionar um token que não existe no texto original[cite: 1]. 
+    Digite a palavra, selecione seu ponto de inserção e clique em <strong>Add token</strong>[cite: 1].</p>
+    <p><strong>Desfazer / Refazer (Undo / Redo):</strong> Os botões de desfazer e refazer no cabeçalho revertem ou reaplicam edições estruturais em ordem[cite: 1]. Observe que 
+    essas ações afetam apenas alterações estruturais na árvore, e não outras edições[cite: 1].</p>
     <hr>
 
-    <h3><u>Working with Sentences</u></h3>
-    <p><strong>Selecting batches of words (Selector tab):</strong> Click the <strong>Selector</strong> tab and enter a token, form, or 
-    label to search by. Matching words across the document are highlighted; click any to deselect them from the batch.</p>
-    <p><strong>Merging sentences (Sentence tab):</strong> Click the <strong>Sentence</strong> tab, select the sentence to append to the 
-    current one, then click <strong>Merge sentences</strong>.</p>
-    <p><strong>Splitting sentences (Sentence tab):</strong> Click the <strong>Sentence</strong> tab, select the word that should be the 
-    last word before the split, then click <strong>Split sentences</strong>.</p>
+    <h3><u>Trabalhando com Sentenças</u></h3>
+    <p><strong>Seleção de palavras em lote (aba Selector):</strong> Clique na aba <strong>Selector</strong> e digite um token, forma ou 
+    rótulo para pesquisar[cite: 1]. As palavras correspondentes em todo o documento serão destacadas; clique em qualquer uma para removê-la da seleção em lote[cite: 1].</p>
+    <p><strong>Unir sentenças (aba Sentence):</strong> Clique na aba <strong>Sentence</strong>, selecione a sentença que deseja anexar à 
+    sentença atual e clique em <strong>Merge sentences</strong>[cite: 1].</p>
+    <p><strong>Dividir sentenças (aba Sentence):</strong> Clique na aba <strong>Sentence</strong>, selecione a palavra que deve ser a 
+    última antes da divisão e clique em <strong>Split sentences</strong>[cite: 1].</p>
     <hr>
 
-    <h3><u>Hotkeys</u></h3>
-    <p><strong>Esc:</strong> Clears the current selection, including batch selections. Does nothing if a modal is open.</p>
-    <p><strong>W:</strong> Moves the selection forward to the next word. If nothing is selected, starts at the first word. Wraps around to the first word after reaching the end of the sentence. Disabled when a modal is open, the XML tab is active, or a batch selection is active.</p>
-    <p><strong>E:</strong> Moves the selection backward to the previous word. If nothing is selected, starts at the last word. Wraps around to the last word after reaching the beginning of the sentence. Disabled when a modal is open, the XML tab is active, or a batch selection is active.</p>
-    <p><strong>1:</strong> Opens the Morph tab.</p>
-    <p><strong>2:</strong> Opens the Relation tab.</p>
-    <p><strong>3:</strong> Opens the aT tab.</p>
-    <p><strong>4:</strong> Opens the Selector tab.</p>
-    <p><strong>5:</strong> Opens the Sentence tab.</p>
-    <p><strong>6:</strong> Opens the XML tab.</p>
-    <p><strong>Ctrl+Z / Cmd+Z:</strong> Undo the last structural edit.</p>
-    <p><strong>Ctrl+Shift+Z / Cmd+Shift+Z:</strong> Redo the last undone structural edit.</p>
-    <p><strong>Ctrl+S / Cmd+S:</strong> Save the current treebank as an XML file.</p>
-    <p><strong>Right-click (tree node):</strong> Opens a mini menu to change the relation label of a node. Also includes shortcut buttons to disconnect the node or connect it directly to the root, where applicable. On a trackpad, use a two-finger click.</p>
+    <h3><u>Atalhos de Teclado</u></h3>
+    <p><strong>Esc:</strong> Limpa a seleção atual, incluindo seleções em lote[cite: 1]. Não faz nada se houver uma janela modal aberta[cite: 1].</p>
+    <p><strong>W:</strong> Move a seleção para a próxima palavra[cite: 1]. Se nada estiver selecionado, começa na primeira palavra[cite: 1]. Volta para a primeira palavra após atingir o final da sentença[cite: 1]. Fica desativado quando uma janela modal está aberta, a aba XML está ativa ou há uma seleção em lote ativa[cite: 1].</p>
+    <p><strong>E:</strong> Move a seleção para a palavra anterior[cite: 1]. Se nada estiver selecionado, começa na última palavra[cite: 1]. Volta para a última palavra após atingir o início da sentença[cite: 1]. Fica desativado quando uma janela modal está aberta, a aba XML está ativa ou há uma seleção em lote ativa[cite: 1].</p>
+    <p><strong>1:</strong> Abre a aba Morph[cite: 1].</p>
+    <p><strong>2:</strong> Abre a aba Relation[cite: 1].</p>
+    <p><strong>3:</strong> Abre a aba aT[cite: 1].</p>
+    <p><strong>4:</strong> Abre a aba Selector[cite: 1].</p>
+    <p><strong>5:</strong> Abre a aba Sentence[cite: 1].</p>
+    <p><strong>6:</strong> Abre a aba XML[cite: 1].</p>
+    <p><strong>Ctrl+Z / Cmd+Z:</strong> Desfaz a última edição estrutural[cite: 1].</p>
+    <p><strong>Ctrl+Shift+Z / Cmd+Shift+Z:</strong> Refaz a última edição estrutural desfeita[cite: 1].</p>
+    <p><strong>Ctrl+S / Cmd+S:</strong> Salva o <em>treebank</em> atual como um arquivo XML[cite: 1].</p>
+    <p><strong>Clique com o botão direito (nó da árvore):</strong> Abre um minimenu para alterar o rótulo de relação de um nó[cite: 1]. Também inclui botões de atalho para desconectar o nó ou conectá-lo diretamente à raiz, quando aplicável[cite: 1]. Em um trackpad, use o clique com dois dedos[cite: 1].</p>
     <hr>
 
-    <h3><u>XML Editing</u></h3>
-    <p>Click the <strong>XML</strong> tab in the sidebar, then click <strong>Edit XML</strong> to view and hand-edit the raw ALDT XML for 
-    the current sentence. Make your changes and click <strong>Confirm</strong>. The XML tool includes schema validation via WebAssembly 
-    (xmllint) to catch errors before they are applied.</p>
+    <h3><u>Edição de XML</u></h3>
+    <p>Clique na aba <strong>XML</strong> na barra lateral e depois em <strong>Edit XML</strong> para visualizar e editar manualmente o código XML ALDT bruto 
+    da sentença atual[cite: 1]. Faça suas alterações e clique em <strong>Confirm</strong>[cite: 1]. A ferramenta XML inclui validação de esquema via WebAssembly 
+    (xmllint) para detectar erros antes que sejam aplicados[cite: 1].</p>
     <hr>
 
-    <h3><u>View Options</u></h3>
-    <p><strong>Table view:</strong> Switch between the interactive tree visualization and a tabular representation of the sentence data.</p>
-    <p><strong>Tree comparison:</strong> Load two ALDT XML files side-by-side from the Advanced Options panel on the input page (or via the 
-    compare button in the header). Differences in head assignments or relation labels are highlighted on the right tree. Each tree can be 
-    navigated independently. Scroll down from the trees (or click the <strong>Table</strong> button) to view an empirical difference table — 
-    sentence numbers are colored green if identical and red if any inconsistency exists; clicking a number jumps both trees to that sentence.</p>
+    <h3><u>Opções de Visualização</u></h3>
+    <p><strong>Visualização em tabela:</strong> Alterna entre a visualização interativa da árvore e uma representação tabular dos dados da sentença[cite: 1].</p>
+    <p><strong>Comparação de árvores:</strong> Carregue dois arquivos XML ALDT lado a lado no painel Advanced Options da página inicial (ou pelo 
+    botão de comparação no cabeçalho)[cite: 1]. As diferenças nas atribuições de regente (<em>head</em>) ou nos rótulos de relação são destacadas na árvore da direita[cite: 1]. Cada árvore pode ser 
+    navegada de forma independente[cite: 1]. Role para baixo após as árvores (ou clique no botão <strong>Table</strong>) para ver uma tabela empírica de diferenças — 
+    os números das sentenças aparecem em verde se forem idênticas e em vermelho se houver alguma inconsistência; clicar em um número leva ambas as árvores diretamente para aquela sentença[cite: 1].</p>
     <hr>
 
-    <h3><u>Saving Your Work</u></h3>
-    <p>Every edit is automatically saved to <code>localStorage</code> — look for the autosave indicator in the lower right of the tree. 
-    To download a permanent copy, click the <strong>Save</strong> (floppy disk) button in the header toolbar, or use 
-    <strong>Ctrl+S</strong>. This exports the current treebank as an <code>.xml</code> file. Be sure to save before exiting — 
-    the Exit button will prompt you to confirm, but unsaved work not yet downloaded will be lost if localStorage is cleared.</p>
+    <h3><u>Salvando seu Trabalho</u></h3>
+    <p>Cada edição é salva automaticamente no <code>localStorage</code> do navegador — observe o indicador de salvamento automático no canto inferior direito da árvore[cite: 1]. 
+    Para baixar uma cópia permanente, clique no botão <strong>Save</strong> (ícone de disquete) na barra superior ou use 
+    <strong>Ctrl+S</strong>[cite: 1]. Isso exporta o <em>treebank</em> atual como um arquivo <code>.xml</code>[cite: 1]. Certifique-se de salvar antes de sair — 
+    o botão <strong>Exit</strong> pedirá confirmação, mas qualquer trabalho não baixado será perdido se o <code>localStorage</code> for limpo[cite: 1].</p>
     <hr>
 
-    <h3><u>Using Compare Mode</u></h3>
+    <h3><u>Usando o Modo de Comparação (Compare Mode)</u></h3>
     <p>
-        Compare mode lets you check your treebank against an instructor's reference tree and see exactly where your 
-        annotations differ. To enter compare mode, click the <strong>Compare</strong> button in the header toolbar and 
-        enter the 6-digit code provided by your instructor. If the code matches a reference tree, the editor will switch 
-        into compare mode immediately.
+        O modo de comparação permite verificar o seu <em>treebank</em> em relação à árvore de referência do professor e ver exatamente onde suas 
+        anotações divergem[cite: 1]. Para entrar no modo de comparação, clique no botão <strong>Compare</strong> na barra superior e 
+        insira o código de 6 dígitos fornecido pelo professor[cite: 1]. Se o código corresponder a uma árvore de referência, o editor entrará 
+        imediatamente no modo de comparação[cite: 1].
     </p>
     <p>
-        While in compare mode the <strong>Compare Mode</strong> panel appears on the right side of the screen in place of 
-        the usual tool tabs. All tool tabs are disabled and the tree is <strong>read-only</strong> meaning you cannot move nodes, 
-        change relations, or open context menus. You can still navigate between sentences normally using the header buttons 
-        or the sentence selector, and the comparison highlights update automatically as you move through the document.
+        No modo de comparação, o painel <strong>Compare Mode</strong> aparece no lado direito da tela no lugar 
+        das abas habituais de ferramentas[cite: 1]. Todas as abas ficam desativadas e a árvore torna-se <strong>somente leitura</strong>, o que significa que não é possível mover nós, 
+        alterar relações ou abrir menus de contexto[cite: 1]. Ainda é possível navegar normalmente entre as sentenças usando os botões do cabeçalho 
+        ou o seletor de sentenças, e os destaques de comparação são atualizados automaticamente conforme você avança pelo documento[cite: 1].
     </p>
     <p>
-        To leave compare mode and resume editing, click the <strong>Exit Compare Mode</strong> button inside the Compare 
-        Mode panel.
+        Para sair do modo de comparação e retomar a edição, clique no botão <strong>Exit Compare Mode</strong> dentro do painel 
+        Compare Mode[cite: 1].
     </p>
-    <p><strong>What the visual markers mean:</strong></p>
+    <p><strong>O que significam os marcadores visuais:</strong></p>
     <ul>
         <li>
-            <strong>Red highlighted word:</strong> The word's <em>lemma</em> does not match the instructor's 
-            reference. The background rectangle behind the word form is filled red.
+            <strong>Palavra destacada em vermelho:</strong> O <em>lemma</em> da palavra não corresponde à referência do 
+            professor[cite: 1]. O retângulo de fundo atrás da forma da palavra é preenchido em vermelho[cite: 1].
         </li>
         <li>
-            <strong>Red highlighted postag:</strong> The word's <em>postag</em> does not match the instructor's 
-            reference. The background rectangle behind the postag above the word is filled red.
+            <strong>Postag destacado em vermelho:</strong> A etiqueta morfológica (<em>postag</em>) da palavra não corresponde à referência do 
+            professor[cite: 1]. O retângulo de fundo atrás da <em>postag</em> acima da palavra é preenchido em vermelho[cite: 1].
         </li>
         <li>
-            <strong>Thick red dependency arc:</strong> The word's <em>head assignment</em> is wrong. It is attached to a 
-            different parent than in the instructor's tree. The arc leading to that word is drawn in red with a heavier 
-            stroke weight.
+            <strong>Arco de dependência vermelho e espesso:</strong> A atribuição do regente (<em>head</em>) da palavra está incorreta[cite: 1]. Ela está ligada a um 
+            nó pai diferente do que consta na árvore do professor[cite: 1]. O arco que leva a essa palavra é desenhado em vermelho com um traço mais 
+            grosso[cite: 1].
         </li>
         <li>
-            <strong>Red highlighted relation:</strong> The <em>dependency relation label</em> on an arc does not match the 
-            instructor's label for that word. The label text itself is highlighted red; the arc may otherwise appear 
-            correct if the head is right.
+            <strong>Relação destacada em vermelho:</strong> O rótulo da <em>relação de dependência</em> em um arco não corresponde ao 
+            rótulo do professor para aquela palavra[cite: 1]. O próprio texto do rótulo é destacado em vermelho; o arco em si pode aparecer 
+            normal caso o regente esteja correto[cite: 1].
         </li>
     </ul>
     <p>
-        A single word can show multiple markers at once if more than one attribute is wrong. Words with no markers are in 
-        full agreement with the instructor's reference for that sentence.
+        Uma única palavra pode exibir vários marcadores ao mesmo tempo se mais de um atributo estiver incorreto[cite: 1]. Palavras sem marcadores estão em 
+        total concordância com a referência do professor naquela sentença[cite: 1].
     </p>
     <hr>
 
-    <h3><u>Supported Languages and Tagsets</u></h3>
-    <p>Arethusa Lite supports Greek, Latin, English, Persian, Arabic, and more. Available annotation tagsets include ALDT (Latin and Greek), 
-    Universal Dependencies, Smyth Grammar, JMH Ancient Greek, Harrington, Wheelock, Pedalion, and beta support for Persian, Lyon Latin, and 
-    Lyon Greek</p>
+    <h3><u>Idiomas e Conjuntos de Etiquetas (Tagsets) Suportados</u></h3>
+    <p>O Arethusa Lite oferece suporte para grego, latim, inglês, persa, árabe e outros idiomas[cite: 1]. Os conjuntos de etiquetas disponíveis incluem ALDT (Latim e Grego), 
+    Universal Dependencies, Smyth Grammar, JMH Ancient Greek, Harrington, Wheelock, Pedalion e suporte beta para Persa, Lyon Latin e 
+    Lyon Greek[cite: 1].</p>
     <hr>
 
-    <h3><u>Troubleshooting</u></h3>
-    <p>Chrome or Edge are recommended. Firefox and Safari have known issues with downloading XML smoothly.</p>
-    <p>If the tree doesn't display correctly, try the Center button to reset the view.</p>
-    <p>If you experience persistent issues, click the <strong>Exit</strong> button to return to the input page and try reloading your document. 
-    Confirm exit when prompted, and ensure any work you want to keep has been downloaded first.</p>
+    <h3><u>Solução de Problemas</u></h3>
+    <p>Recomenda-se o uso do Chrome ou do Edge[cite: 1]. O Firefox e o Safari apresentam problemas conhecidos ao baixar arquivos XML corretamente[cite: 1].</p>
+    <p>Se a árvore não for exibida corretamente, experimente clicar no botão <strong>Center</strong> para redefinir a visualização[cite: 1].</p>
+    <p>Se ocorrerem problemas persistentes, clique no botão <strong>Exit</strong> para retornar à página inicial e tente recarregar o seu documento[cite: 1]. 
+    Confirme a saída quando solicitado e certifique-se de ter baixado antes qualquer trabalho que deseje manter[cite: 1].</p>
     <hr>
 
-    <h3><u>Adding an Instructor Tree</u></h3>
+    <h3><u>Adicionando uma Árvore do Professor (Instructor Tree)</u></h3>
     <p>
-        To add a new tree to the instructor set, prepare a valid treebank XML file with the standard root element 
-        and set its code attribute to a unique 6-digit numeric string (e.g. code='004217'). This is the code you 
-        will distribute to students. Place the completed file in the instructorTrees/ folder at the project root, 
-        then open app/treebanking/ui/compareModal.js and add the file's basename to the INSTRUCTOR_TREE_FILES array 
-        near the top of the file (e.g. 'MyPassage_TEACHER.xml'). That one-line addition is all that is required; 
-        the modal will fetch and search the new file automatically the next time a student enters a matching code. 
-        The header line should look something like: <code>&lt;treebank xml:lang="grc" version="1.5" direction="ltr" format="morphgrc" code='000000'&gt;&lt;/treebank&gt;</code>
+        Para adicionar uma nova árvore ao conjunto do professor, prepare um arquivo XML de <em>treebank</em> válido com o elemento raiz padrão 
+        e defina o atributo <code>code</code> com uma sequência numérica exclusiva de 6 dígitos (ex.: <code>code='004217'</code>)[cite: 1]. Esse é o código que você 
+        distribuirá aos alunos[cite: 1]. Coloque o arquivo concluído na pasta <code>instructorTrees/</code> na raiz do projeto, 
+        abra <code>app/treebanking/ui/compareModal.js</code> e adicione o nome base do arquivo ao array <code>INSTRUCTOR_TREE_FILES</code> 
+        próximo ao topo do arquivo (ex.: <code>'MyPassage_TEACHER.xml'</code>)[cite: 1]. Essa adição de uma linha é tudo o que é necessário; 
+        o modal buscará e pesquisará o novo arquivo automaticamente na próxima vez que um aluno inserir o código correspondente[cite: 1]. 
+        A linha de cabeçalho deve ser semelhante a: <code>&lt;treebank xml:lang="grc" version="1.5" direction="ltr" format="morphgrc" code='000000'&gt;&lt;/treebank&gt;</code>[cite: 1]
     </p>
     <hr>
 
-    <h3><u>Further Documentation</u></h3>
-    <a href="https://github.com/cseseniordesign./wiki" target="_blank">Project Wiki</a>
+    <h3><u>Documentação Adicional</u></h3>
+    <a href="https://github.com/cseseniordesign./wiki" target="_blank">Wiki do Projeto</a>[cite: 1]
 
 </body>
 </html>
