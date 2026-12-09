@@ -77,7 +77,7 @@ function sendSentence() {
     }else if(language.value === "lat") {
       tagset = getRegistryEntry("aldt-lat"); // default to ALDT-LAT for Latin if no selection
     } else {
-      showToast("Please select an annotation format.");
+      showToast("Por favor, selecione um formato de anotação.");
       return;
     }
   }
