@@ -466,12 +466,12 @@ html, body {
 .app-footer {
   margin: 12px 0 0 0;
   padding: 8px 16px;
-  font-size: 12px;
+  font-size: 14px;
   line-height: 1.4;
   text-align: center;
 }
 
 .app-footer p {
   margin: 0;
-  padding: 0;
+  padding: 8px 16px;
 }
