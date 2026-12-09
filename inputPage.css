@@ -129,12 +129,18 @@ html, body{
   background-color: #008CBA;
   color: white;
   border-radius: 8px;
-  font-size: 12px;
+  font-size: 14px;
   border: 2px solid #ccc;
   outline: none;
   box-sizing: border-box;
   background: #008CBA;
   color: white;
+}
+
+input[type="file"],
+input[type="file"]::file-selector-button,
+input[type="file"]::-webkit-file-upload-button {
+  font-size: 14px;
 }
 
 .edit-button:hover {
@@ -334,8 +340,8 @@ html, body{
 
 .compare-btn {
   margin-top: 8px;
-  padding: 0.875rem 1.75rem 0.9375rem;
-  font-size: 0.8125rem;
+  padding: 0.975rem 1.75rem 0.9375rem;
+  font-size: 0.9rem;
   border: 2px solid #ccc;
   border-radius: 8px;
   background: #52bb7e;
@@ -410,4 +416,49 @@ input[type="file"]::file-selector-button {
   padding: 0.45rem 0.9rem;
   margin-right: 0.6rem;
   cursor: pointer;
+}
+
+/* Corrige o transbordamento horizontal dos campos e dos botões Save / Reset */
+*, *::before, *::after {
+  box-sizing: border-box;
+}
+
+html, body {
+  max-width: 100%;
+  overflow-x: hidden;
+}
+
+#advancedOptions,
+#advancedOptions > div,
+.advanced-options,
+.advanced-options > div {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 8px;
+  max-width: 100%;
+  width: 100%;
+}
+
+#advancedOptions select,
+#advancedOptions input[type="text"],
+#advancedOptions input[type="url"],
+.advanced-options select,
+.advanced-options input[type="text"],
+.advanced-options input[type="url"] {
+  max-width: 100%;
+  min-width: 0;
+  flex: 1 1 220px;
+}
+
+#advancedOptions button,
+.advanced-options button,
+#resetBtn,
+.reset-btn {
+  position: static !important;
+  float: none !important;
+  margin-left: 0 !important;
+  margin-right: 8px !important;
+  max-width: 100%;
+  flex: 0 1 auto;
 }
