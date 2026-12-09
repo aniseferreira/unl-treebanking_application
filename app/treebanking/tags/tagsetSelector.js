@@ -56,10 +56,10 @@ function _buildHTML() {
 
   return `
 <div class="ts-wrapper">
-  <label class="ts-label" for="ts-select">Annotation Format</label>
+  <label class="ts-label" for="ts-select">Formato de anotação</label>
   <div class="ts-row">
     <select id="ts-select" class="ts-select">
-      <option value="">— Choose a tagset —</option>
+      <option value="">— Escolher tagset —</option>
       ${options}
     </select>
   </div>
